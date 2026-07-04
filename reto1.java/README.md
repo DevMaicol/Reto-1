@@ -1,18 +1,9 @@
-## Getting Started
+Hola, hago entrega del Reto 1 de la clase anterior.
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## ¿Cómo ejecutar?
 
-## Folder Structure
+Para ejecutar el proyecto, abre la clase `App.java`. Luego, haz clic derecho en cualquier parte del código y selecciona la opción "Run Java".
 
-The workspace contains two folders by default, where:
+También puedes ejecutarlo haciendo clic en el ícono de play ubicado en la parte superior derecha de Visual Studio Code.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Gracias por su atención :)!
